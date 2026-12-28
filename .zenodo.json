@@ -3,7 +3,7 @@
   "upload_type": "dataset",
   "publication_date": "2026-12-28",
   "version": "2026.12",
-  "description": "<p>Aggregated, de-identified empirical dataset auditing the Majestic Million Top 1,000,000 global domains against Google's complete Web Search Copyright Removals Transparency Report archive (snapshot 2026-12-25 20:24:20 GMT; 191.67M notices / 2.97B cumulative URLs removed) and validating historical counts via a deterministic 7-stratum live Google Search double-check (seed = 20261227; N = 1,044/1,050 verified = 99.43%).</p><p>Key findings (Release v2026.12): (1) 60.17% of reported global domains (147,656 / 245,399) had zero URLs removed by Google; (2) only 5.96% weighted (~5,825 of 97,743 historically delisted global domains) still display an active page-1 DMCA removal footer today (88.05% cleanly indexed on page 1 — a 16.8x archive overstatement gap); (3) 0.00% (0/182) of pre-2023 delisted domains still show a live page-1 DMCA footer; (4) live DMCA visibility jumps 28x past 100 cumulative removed URLs (0.75% at 1 URL vs. 20.99% at 101+ URLs); and (5) validation controls recorded 0/100 (0.00%) negative-control false positives and 37/38 (97.37%) live Harvard Lumen Notice ID HTTP 302 unwraps. Full report and charts: <a href=\"https://dmcaai.com/en/global-google-dmca-study-2026/\">dmcaai.com/en/global-google-dmca-study-2026/</a>.</p>",
+  "description": "<p>Aggregated, de-identified empirical dataset auditing the Majestic Million Top 1,000,000 global domains against Google's complete Web Search Copyright Removals Transparency Report archive (snapshot 2026-12-25 20:24:20 GMT; 191.67M notices / 2.97B cumulative URLs removed) and validating historical counts via a deterministic 7-stratum live Google Search double-check (seed = 20261227; N = 1,044/1,050 verified = 99.43%).</p><p>Key findings (Release v2026.12): (1) 60.17% of reported global domains (147,656 / 245,399) had zero URLs removed by Google; (2) only 5.96% weighted (~5,825 of 97,743 historically delisted global domains) still display an active page-1 DMCA removal footer today (88.05% cleanly indexed on page 1 — a 16.8x archive overstatement gap); (3) 0.00% (0/182) of pre-2023 delisted domains still show a live page-1 DMCA footer; (4) live DMCA visibility jumps 28x past 100 cumulative removed URLs (0.75% at 1 URL vs. 20.99% at 101+ URLs); and (5) validation controls recorded 0/100 (0.00%) negative-control false positives and 37/38 (97.37%) live Harvard Lumen Notice ID HTTP 302 unwraps. Full report and charts: <a href=\"https://dmcaai.com/en/global-google-dmca-study/\">dmcaai.com/en/global-google-dmca-study/</a>.</p>",
   "creators": [
     {
       "name": "Nguyen, Thanh Khiet",
@@ -27,7 +27,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://dmcaai.com/en/global-google-dmca-study-2026/",
+      "identifier": "https://dmcaai.com/en/global-google-dmca-study/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
     },

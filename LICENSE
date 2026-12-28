@@ -4,7 +4,7 @@ Dual License Notice
 1. Datasets & Editorial Charts (`data/**/*.csv`, `data/**/*.json`, `charts/*.svg`, `charts/*.png`):
    Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
    https://creativecommons.org/licenses/by/4.0/
-   Attribution: Nguyen Thanh Khiet & DMCA AI Research Group (https://dmcaai.com/en/global-google-dmca-study-2026/).
+   Attribution: Nguyen Thanh Khiet & DMCA AI Research Group (https://dmcaai.com/en/global-google-dmca-study/).
 
 2. Verification, Sampling & Visualization Scripts (`scripts/*.py`):
    MIT License — Copyright (c) 2026 DMCA AI Co., Ltd.

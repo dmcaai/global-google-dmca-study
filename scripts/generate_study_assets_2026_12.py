@@ -217,7 +217,8 @@ def build_global_datasets() -> tuple[dict, dict[str, str]]:
         "published_date": "2026-12-28",
         "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
         "title": "Global Google DMCA Ground-Truth Study 2026: 1,000,000 Domains & 60,104 Tax-ID-Verified Stores Cross-Checked Against Live Google Search",
-        "canonical_url": "https://dmcaai.com/en/global-google-dmca-study-2026/",
+        "canonical_url": "https://dmcaai.com/en/global-google-dmca-study/",
+        "github_repository_url": "https://github.com/dmcaai/global-google-dmca-study",
         "companion_national_census_url": "https://dmcaai.com/en/vietnam-ecommerce-website-study-2026/",
         "dataset_csv_url": "https://dmcaai.com/datasets/dmcaai-global-1m-google-dmca-study-2026.csv",
         "dataset_csv_sha256": csv_sha,
@@ -290,7 +291,7 @@ def write_press_charts(pub: dict) -> list[Path]:
         ftr = f"""
   <line x1="56" y1="622" x2="1144" y2="622" stroke="#E2E8F0" stroke-width="1"/>
   <text x="56" y="648" font-family="{font_sans}" font-size="11.5" font-weight="600" fill="#475569">{source_note}</text>
-  <text x="1144" y="648" text-anchor="end" font-family="{font_mono}" font-size="11" font-weight="700" fill="#0284C7">DMCA AI · dmcaai.com/en/global-google-dmca-study-2026/ · CC BY 4.0</text>
+  <text x="1144" y="648" text-anchor="end" font-family="{font_mono}" font-size="11" font-weight="700" fill="#0284C7">DMCA AI · dmcaai.com/en/global-google-dmca-study/ · CC BY 4.0</text>
 """
         return hdr, ftr
 

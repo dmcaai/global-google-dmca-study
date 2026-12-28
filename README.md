@@ -7,7 +7,7 @@
 
 Open, de-identified empirical dataset and replication code published by **DMCA AI Co., Ltd.** (U.S. Copyright Office Designated Agent `#DMCA-1070366`), auditing the **Majestic Million (Top 1,000,000 global domains)** against Google's complete **Web Search Copyright Removals Transparency Report** archive (snapshot `2026-12-25 20:24:20 GMT`) and double-checking historical archive counts directly against **live Google Search results** (`seed = 20261227`, **`1,044 / 1,050 = 99.43%`** verified live).
 
-- **Full Interactive Report & Copy-Ready Press Quotes:** https://dmcaai.com/en/global-google-dmca-study-2026/
+- **Full Interactive Report & Copy-Ready Press Quotes:** https://dmcaai.com/en/global-google-dmca-study/
 - **Official Press Kit & High-Res Assets:** https://dmcaai.com/en/press-kit/
 - **Companion National Tax-ID Control Repository:** https://github.com/dmcaai/vietnam-ecommerce-dmca-study
 - **Live 3-Layer Google Index & Lumen DMCA Diagnostic Tool:** https://dmcaai.com/en/check-dmca/
@@ -90,7 +90,7 @@ python3 scripts/verify_checksums.py
 ```
 
 - `dmcaai-global-1m-google-dmca-study-2026.csv` — `SHA-256`: `dba32cdbe23715bc502442100561df4c214102c3db167fd9a3834c4f6230d251`
-- `global-google-dmca-study-2026-summary.json` — `SHA-256`: `a042a841d7a77e54bf1270f18942aa64e2f3406f86b0f76c052a0efa19cc136f`
+- `global-google-dmca-study-2026-summary.json` — `SHA-256`: `bb9bacdd772d3dacf66cf6e3197f07071185614d88e47039576fc557691dd6d5`
 
 ---
 
@@ -105,7 +105,7 @@ python3 scripts/verify_checksums.py
 ## How to Cite
 
 ### APA 7th Edition
-> Nguyen, T. K., & DMCA AI Research Group. (2026). *Global Google DMCA ground-truth study 2026: 1,000,000 top domains cross-checked against live Google Search* (Version 2026.12) [Data set]. DMCA AI Co., Ltd. (#DMCA-1070366). https://dmcaai.com/en/global-google-dmca-study-2026/
+> Nguyen, T. K., & DMCA AI Research Group. (2026). *Global Google DMCA ground-truth study 2026: 1,000,000 top domains cross-checked against live Google Search* (Version 2026.12) [Data set]. DMCA AI Co., Ltd. (#DMCA-1070366). https://dmcaai.com/en/global-google-dmca-study/
 
 ### BibTeX
 ```bibtex
@@ -116,7 +116,7 @@ python3 scripts/verify_checksums.py
   month     = {dec},
   version   = {2026.12},
   publisher = {DMCA AI Co., Ltd. (USCO Designated Agent \#DMCA-1070366)},
-  url       = {https://dmcaai.com/en/global-google-dmca-study-2026/},
+  url       = {https://dmcaai.com/en/global-google-dmca-study/},
   note      = {CC BY 4.0; N=1,044/1,050 live verified (seed=20261227); CSV SHA-256: dba32cdbe23715bc502442100561df4c214102c3db167fd9a3834c4f6230d251}
 }
 ```
