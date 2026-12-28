@@ -158,7 +158,9 @@
         "active_dmca_page1_total_pct": 1.97,
         "deindexed_total_pct": 14.43,
         "estimated_live_active_dmca_domains": 54,
-        "overstatement_vs_gtr_removed_x": 51.2
+        "overstatement_vs_gtr_removed_x": 50.8,
+        "overstatement_from_rounded_int_domains_x": 51.2,
+        "overstatement_rounding_note": "Exact weighted rate is 54.43 / 2,764 = 1.969247% (1 / 0.01969247 = 50.78x, rounded to 50.8x). Dividing 2,764 by the integer-rounded domain estimate 54 yields 51.19x (51.2x)."
       },
       "weights": {
         "S4_VN_MOIT_REMOVED_2025_2026": 0.2551,
