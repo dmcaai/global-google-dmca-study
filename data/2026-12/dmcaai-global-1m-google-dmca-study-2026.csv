@@ -1,0 +1,42 @@
+section,code,label,count_or_k,sample_or_pop_n,rate_pct,ci95_low_pct,ci95_high_pct,notes
+Macro_Global_1M,TOP1M_UNIVERSE,"Global Top 1,000,000 Domains Audited (Majestic Million)",1000000,1000000,100.0,,,Cross-joined against Google Transparency Report ZIP (Last-Modified 2026-12-25 20:24:20 GMT)
+Macro_Global_1M,TOP1M_REPORTED_ANY,Global Top 1M Domains Named in Any Google DMCA Report,245399,1000000,24.54,,,"191,674,593 cumulative notices; reporting does NOT mean Google removed a URL"
+Macro_Global_1M,TOP1M_ZERO_REMOVED,Reported Global Top 1M Domains With ZERO URLs Removed by Google,147656,245399,60.17,,,60.17% of all DMCA-reported global domains had 0 URLs removed in GTR
+Macro_Global_1M,TOP1M_HIST_REMOVED,Global Top 1M Domains With Historical urls_removed > 0 (2011-2026),97743,1000000,9.77,,,"2,968,604,484 cumulative URLs removed across 2011-2026"
+Macro_Global_1M,TOP1M_LIVE_ACTIVE_EST,Estimated Global Top 1M Domains Showing Live Page-1 DMCA Notice Today,5825,97743,5.96,,,"Population-weighted from S1+S2 (n=395/400); 16.8x smaller than cumulative GTR 97,743 (42.1x smaller than raw 245,399 reports)"
+Macro_VN_MOIT,VN_MOIT_PLATFORMS,Vietnam MOIT Registered E-Commerce Platforms (online.gov.vn Dec 26 2026),60104,60104,100.0,,,"57,831 unique normalized root domains; 100% government Tax-ID-verified businesses"
+Macro_VN_MOIT,VN_MOIT_REPORTED_ANY,MOIT Tax-ID-Verified Root Domains Named in Any Google DMCA Report,5597,57831,9.68,,,"50.62% (2,833 domains) had 0 URLs removed; among 5,567 non-mega SMEs 78.71% of resolved URLs received No Action"
+Macro_VN_MOIT,VN_MOIT_HIST_REMOVED,MOIT Root Domains With Historical urls_removed > 0 (2011-2026),2764,57831,4.78,,,"705 domains with latest notice in 2025-2026; 2,059 historical 2011-2024"
+Macro_VN_MOIT,VN_MOIT_LIVE_ACTIVE_EST,Estimated MOIT Root Domains Showing Live Page-1 DMCA Notice Today,54,2764,1.97,,,"Population-weighted from S4+S5 (n=350/350); reproduces 100% population census of 57-59 sites (51.2x smaller than cumulative GTR 2,764)"
+GroundTruth_Strata,S1_GLOBAL_REMOVED_2025_2026,Live Page-1 Active DMCA Rate — S1_GLOBAL_REMOVED_2025_2026,18,198,9.09,5.83,13.91,pop=59855; clean_p1=87.88%; deindexed=3.54%; comm_live=62.5%; creator_leak_rep=17.0%
+GroundTruth_Strata,S2_GLOBAL_REMOVED_HISTORICAL,Live Page-1 Active DMCA Rate — S2_GLOBAL_REMOVED_HISTORICAL,2,197,1.02,0.28,3.63,pop=37888; clean_p1=88.32%; deindexed=10.66%; comm_live=55.5%; creator_leak_rep=8.0%
+GroundTruth_Strata,S3_GLOBAL_COMMERCIAL_FILTERED,Live Page-1 Active DMCA Rate — S3_GLOBAL_COMMERCIAL_FILTERED,5,199,2.51,1.08,5.75,pop=26107; clean_p1=90.95%; deindexed=6.53%; comm_live=60.0%; creator_leak_rep=30.0%
+GroundTruth_Strata,S4_VN_MOIT_REMOVED_2025_2026,Live Page-1 Active DMCA Rate — S4_VN_MOIT_REMOVED_2025_2026,12,250,4.8,2.77,8.2,pop=705; clean_p1=91.6%; deindexed=4.0%; comm_live=85.2%; creator_leak_rep=8.8%
+GroundTruth_Strata,S5_VN_MOIT_REMOVED_HISTORICAL,Live Page-1 Active DMCA Rate — S5_VN_MOIT_REMOVED_HISTORICAL,1,100,1.0,0.18,5.45,pop=2059; clean_p1=81.0%; deindexed=18.0%; comm_live=75.0%; creator_leak_rep=3.0%
+GroundTruth_Strata,S6_CONTROL_GLOBAL_ZERO_REMOVED,Live Page-1 Active DMCA Rate — S6_CONTROL_GLOBAL_ZERO_REMOVED,0,50,0.0,0.0,7.13,pop=147656; clean_p1=98.0%; deindexed=2.0%; comm_live=68.0%; creator_leak_rep=8.0%
+GroundTruth_Strata,S6_CONTROL_VN_ZERO_REMOVED,Live Page-1 Active DMCA Rate — S6_CONTROL_VN_ZERO_REMOVED,0,50,0.0,0.0,7.13,pop=2833; clean_p1=96.0%; deindexed=4.0%; comm_live=88.0%; creator_leak_rep=4.0%
+Magnitude_100URL_Cliff,MAG_1_URL,Live Active DMCA Rate by GTR Historical Removed URLs (1 URL),2,268,0.75,0.2,2.68,clean_p1=90.3%; deindexed=8.96%; full_wipeouts=0
+Magnitude_100URL_Cliff,MAG_2-5_URLs,Live Active DMCA Rate by GTR Historical Removed URLs (2-5 URLs),9,328,2.74,1.45,5.13,clean_p1=92.68%; deindexed=4.57%; full_wipeouts=0
+Magnitude_100URL_Cliff,MAG_6-20_URLs,Live Active DMCA Rate by GTR Historical Removed URLs (6-20 URLs),7,170,4.12,2.01,8.25,clean_p1=86.47%; deindexed=9.41%; full_wipeouts=0
+Magnitude_100URL_Cliff,MAG_21-100_URLs,Live Active DMCA Rate by GTR Historical Removed URLs (21-100 URLs),3,97,3.09,1.06,8.7,clean_p1=90.72%; deindexed=6.19%; full_wipeouts=0
+Magnitude_100URL_Cliff,MAG_101+_URLs,Live Active DMCA Rate by GTR Historical Removed URLs (101+ URLs),17,81,20.99,13.54,31.07,clean_p1=71.6%; deindexed=9.88%; full_wipeouts=2
+Year_Decay_Global_S1_S2,YR_Global_S1_S2_2026,Live Active DMCA Rate by Latest GTR Notice Year (Global_S1_S2: 2026),17,165,10.3,6.53,15.88,clean_p1=87.27%; deindexed=3.03%
+Year_Decay_Global_S1_S2,YR_Global_S1_S2_2025,Live Active DMCA Rate by Latest GTR Notice Year (Global_S1_S2: 2025),1,33,3.03,0.54,15.32,clean_p1=90.91%; deindexed=6.06%
+Year_Decay_Global_S1_S2,YR_Global_S1_S2_2024,Live Active DMCA Rate by Latest GTR Notice Year (Global_S1_S2: 2024),1,38,2.63,0.47,13.49,clean_p1=86.84%; deindexed=10.53%
+Year_Decay_Global_S1_S2,YR_Global_S1_S2_2023,Live Active DMCA Rate by Latest GTR Notice Year (Global_S1_S2: 2023),1,33,3.03,0.54,15.32,clean_p1=87.88%; deindexed=9.09%
+Year_Decay_Global_S1_S2,YR_Global_S1_S2_2011-2022,Live Active DMCA Rate by Latest GTR Notice Year (Global_S1_S2: 2011-2022),0,126,0.0,0.0,2.96,clean_p1=88.89%; deindexed=11.11%
+Year_Decay_VN_MOIT_S4_S5,YR_VN_MOIT_S4_S5_2026,Live Active DMCA Rate by Latest GTR Notice Year (VN_MOIT_S4_S5: 2026),7,103,6.8,3.33,13.37,clean_p1=91.26%; deindexed=1.94%
+Year_Decay_VN_MOIT_S4_S5,YR_VN_MOIT_S4_S5_2025,Live Active DMCA Rate by Latest GTR Notice Year (VN_MOIT_S4_S5: 2025),5,147,3.4,1.46,7.71,clean_p1=91.84%; deindexed=5.44%
+Year_Decay_VN_MOIT_S4_S5,YR_VN_MOIT_S4_S5_2024,Live Active DMCA Rate by Latest GTR Notice Year (VN_MOIT_S4_S5: 2024),0,22,0.0,0.0,14.87,clean_p1=77.27%; deindexed=22.73%
+Year_Decay_VN_MOIT_S4_S5,YR_VN_MOIT_S4_S5_2023,Live Active DMCA Rate by Latest GTR Notice Year (VN_MOIT_S4_S5: 2023),1,22,4.55,0.81,21.8,clean_p1=86.36%; deindexed=9.09%
+Year_Decay_VN_MOIT_S4_S5,YR_VN_MOIT_S4_S5_2011-2022,Live Active DMCA Rate by Latest GTR Notice Year (VN_MOIT_S4_S5: 2011-2022),0,56,0.0,0.0,6.42,clean_p1=80.36%; deindexed=19.64%
+Global_Top10_TLDs_Removed,TLD_COM,Global Top 1M Domains With urls_removed > 0 in .com,47013,97743,48.1,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_ORG,Global Top 1M Domains With urls_removed > 0 in .org,6490,97743,6.64,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_RU,Global Top 1M Domains With urls_removed > 0 in .ru,6039,97743,6.18,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_NET,Global Top 1M Domains With urls_removed > 0 in .net,4753,97743,4.86,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_UK,Global Top 1M Domains With urls_removed > 0 in .uk,1603,97743,1.64,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_PL,Global Top 1M Domains With urls_removed > 0 in .pl,1229,97743,1.26,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_DE,Global Top 1M Domains With urls_removed > 0 in .de,1228,97743,1.26,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_IT,Global Top 1M Domains With urls_removed > 0 in .it,1091,97743,1.12,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_UA,Global Top 1M Domains With urls_removed > 0 in .ua,999,97743,1.02,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"
+Global_Top10_TLDs_Removed,TLD_IO,Global Top 1M Domains With urls_removed > 0 in .io,997,97743,1.02,,,"Across all 97,743 Majestic Million domains with historical Google URL removals (Dec 25 2026 GTR)"

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="The 100-URL Cliff showing active live DMCA visibility jumping 28x from 0.75% at 1 URL to 20.99% at 101+ URLs">
+
+  <rect width="1200" height="675" fill="#FFFFFF" rx="0"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="0" y="0" width="220" height="6" fill="#0284C7"/>
+  <text x="56" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#0F172A" letter-spacing="-0.4">The 100-URL Cliff: Live Google DMCA Visibility Jumps 28x Above 100 Removed URLs</text>
+  <text x="56" y="82" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#475569">Share of GTR-removed domains showing a live page-1 DMCA footer by cumulative URLs removed (N = 944 verified positive-strata domains)</text>
+  <line x1="56" y1="100" x2="1144" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="204" y="144" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B">GTR REMOVED BUCKET</text>
+  <text x="220" y="144" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B">LIVE GOOGLE PAGE-1 ACTIVE DMCA RATE</text>
+  <text x="1124" y="144" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F766E">PAGE-1 CLEAN RATE</text>
+  <line x1="220.0" y1="158" x2="220.0" y2="515" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="220.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">0%</text>
+  <line x1="352.0" y1="158" x2="352.0" y2="515" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="352.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">5%</text>
+  <line x1="484.0" y1="158" x2="484.0" y2="515" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="484.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">10%</text>
+  <line x1="616.0" y1="158" x2="616.0" y2="515" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="616.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">15%</text>
+  <line x1="748.0" y1="158" x2="748.0" y2="515" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="748.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">20%</text>
+  <line x1="880.0" y1="158" x2="880.0" y2="515" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="880.0" y="542" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">25%</text>
+  <text x="204" y="208" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">1 URL</text>
+  <rect x="220" y="184" width="19.8" height="38" rx="6" fill="#64748B"/>
+  <text x="251.8" y="208" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#64748B">0.75%</text>
+  <text x="331.8" y="208" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(2 / 268 domains)</text>
+  <text x="1124" y="208" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F766E">90.3% clean</text>
+  <text x="204" y="274" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">2–5 URLs</text>
+  <rect x="220" y="250" width="72.3" height="38" rx="6" fill="#0284C7"/>
+  <text x="304.3" y="274" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#0284C7">2.74%</text>
+  <text x="384.3" y="274" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(9 / 328 domains)</text>
+  <text x="1124" y="274" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F766E">92.7% clean</text>
+  <text x="204" y="340" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">6–20 URLs</text>
+  <rect x="220" y="316" width="108.8" height="38" rx="6" fill="#0284C7"/>
+  <text x="340.8" y="340" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#0284C7">4.12%</text>
+  <text x="420.8" y="340" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(7 / 170 domains)</text>
+  <text x="1124" y="340" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F766E">86.5% clean</text>
+  <text x="204" y="406" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A">21–100 URLs</text>
+  <rect x="220" y="382" width="81.6" height="38" rx="6" fill="#0284C7"/>
+  <text x="313.6" y="406" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#0284C7">3.09%</text>
+  <text x="393.6" y="406" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(3 / 97 domains)</text>
+  <text x="1124" y="406" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F766E">90.7% clean</text>
+  <rect x="56" y="434" width="1088" height="66" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="204" y="472" text-anchor="end" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#991B1B">101+ URLs</text>
+  <rect x="220" y="448" width="554.1" height="38" rx="6" fill="#DC2626"/>
+  <text x="786.1" y="472" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="800" fill="#DC2626">20.99%</text>
+  <text x="866.1" y="472" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(17 / 81 domains)</text>
+  <text x="1124" y="472" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0F766E">71.6% clean</text>
+  <!-- Bottom analytical takeaway strip -->
+  <rect x="56" y="562" width="1088" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="76" y="589" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#334155"><tspan font-weight="800" fill="#B91C1C">28x Jump (0.75% → 20.99%):</tspan> Both full-domain wipeouts (2/2) hit the 101+ URL tier; below 100 URLs, 86–93% appear clean on page 1 despite deep removals.</text>
+
+  <line x1="56" y1="622" x2="1144" y2="622" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="648" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Source: DMCA AI Live Google Audit (Dec 27–28, 2026, excl. S6) · 37/38 hits unwrapped Lumen IDs.</text>
+  <text x="1144" y="648" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">DMCA AI · dmcaai.com/en/global-google-dmca-study-2026/ · CC BY 4.0</text>
+
+</svg>

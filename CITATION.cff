@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Global Google DMCA Ground-Truth Study (1,000,000 Top Domains Cross-Checked Against Live Google Search)"
+message: "If you cite this dataset, charts, or replication scripts in journalism, SEO research, or academic publications, please cite it using the metadata below."
+type: dataset
+authors:
+  - given-names: Thanh Khiet
+    family-names: Nguyen
+    email: khiet@dmcaai.com
+    affiliation: "DMCA AI Co., Ltd. (USCO Designated Agent #DMCA-1070366)"
+    orcid: "https://orcid.org/0009-0003-4276-2265"
+version: "2026.12"
+date-released: 2026-12-28
+license: CC-BY-4.0
+url: "https://dmcaai.com/en/global-google-dmca-study-2026/"
+repository-code: "https://github.com/dmcaai/global-google-dmca-study"
+keywords:
+  - DMCA
+  - Google Transparency Report
+  - Lumen Database
+  - Majestic Million
+  - copyright takedown
+  - live Google Search audit
+  - SERP half-life
+  - 100-URL threshold
+  - 17 U.S.C. 512
+abstract: "De-identified empirical open dataset auditing the Majestic Million Top 1,000,000 global domains against Google's Web Search Copyright Removals Transparency Report (2026-12-25) and verifying live Google Search state across 7 deterministic strata (seed=20261227; N=1,044/1,050 verified = 99.43%; 0/100 negative control false positives; 37/38 Harvard Lumen Notice ID HTTP 302 unwraps)."

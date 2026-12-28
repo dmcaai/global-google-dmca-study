@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="DMCA SERP Half-Life Decay by Latest Notice Year showing 0% pre-2023 survival">
+
+  <rect width="1200" height="675" fill="#FFFFFF" rx="0"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="0" y="0" width="220" height="6" fill="#0284C7"/>
+  <text x="56" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#0F172A" letter-spacing="-0.4">The Google DMCA SERP Half-Life: Zero Pre-2023 Notices Survived on Page 1</text>
+  <text x="56" y="82" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#475569">Share of GTR-removed domains still displaying a live Google DMCA notice by latest notice year (Global N = 395 vs. VN Tax-ID N = 350)</text>
+  <line x1="56" y1="100" x2="1144" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Legend -->
+  <rect x="110" y="118" width="16" height="16" rx="3" fill="#0284C7"/>
+  <text x="134" y="131" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Global Top 1M (S1+S2, n = 395 verified)</text>
+  <rect x="440" y="118" width="16" height="16" rx="3" fill="#0D9488"/>
+  <text x="464" y="131" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">VN Tax-ID-Verified Stores (S4+S5, n = 350 verified)</text>
+
+  <!-- Key Insight Callout -->
+  <rect x="760" y="162" width="368" height="114" rx="10" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="780" y="190" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0369A1">Key Finding: Rapid Visual Decay</text>
+  <text x="780" y="214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#0C4A6E">• 2026 notices show 10.3% (Global) &amp; 6.8% (VN) live</text>
+  <text x="780" y="235" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#0C4A6E">• Drops ~3x within 12 months (2025: 3.0%–3.4%)</text>
+  <text x="780" y="256" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">• Pre-2023 combined: 0 / 182 (0.00%) visible today</text>
+
+  <!-- Highlight box around 2011-2022 -->
+  <rect x="912" y="458" width="166" height="110" rx="8" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="995" y="446" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#DC2626">0 / 182 DOMAINS (0.00%)</text>
+
+  <line x1="110" y1="520.0" x2="1130" y2="520.0" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="96" y="525.0" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">0%</text>
+  <line x1="110" y1="434.5" x2="1130" y2="434.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="96" y="439.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">3%</text>
+  <line x1="110" y1="349.0" x2="1130" y2="349.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="96" y="354.0" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">6%</text>
+  <line x1="110" y1="263.5" x2="1130" y2="263.5" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="96" y="268.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">9%</text>
+  <line x1="110" y1="178.0" x2="1130" y2="178.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="96" y="183.0" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#64748B">12%</text>
+  <rect x="131" y="226.4" width="56" height="293.6" rx="5" fill="#0284C7"/>
+  <text x="159" y="204.4" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">10.30%</text>
+  <text x="159" y="219.4" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(17/165)</text>
+  <rect x="203" y="326.2" width="56" height="193.8" rx="5" fill="#0D9488"/>
+  <text x="231" y="304.2" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F766E">6.80%</text>
+  <text x="231" y="319.2" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(7/103)</text>
+  <text x="195" y="552" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">2026</text>
+  <rect x="331" y="433.6" width="56" height="86.4" rx="5" fill="#0284C7"/>
+  <text x="359" y="411.6" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">3.03%</text>
+  <text x="359" y="426.6" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(1/33)</text>
+  <rect x="403" y="423.1" width="56" height="96.9" rx="5" fill="#0D9488"/>
+  <text x="431" y="401.1" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F766E">3.40%</text>
+  <text x="431" y="416.1" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(5/147)</text>
+  <text x="395" y="552" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">2025</text>
+  <rect x="531" y="445.0" width="56" height="75.0" rx="5" fill="#0284C7"/>
+  <text x="559" y="423.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">2.63%</text>
+  <text x="559" y="438.0" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(1/38)</text>
+  <rect x="603" y="517.0" width="56" height="3.0" rx="5" fill="#CBD5E1"/>
+  <text x="631" y="495.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#64748B">0.00%</text>
+  <text x="631" y="510.0" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(0/22)</text>
+  <text x="595" y="552" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">2024</text>
+  <rect x="731" y="433.6" width="56" height="86.4" rx="5" fill="#0284C7"/>
+  <text x="759" y="411.6" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">3.03%</text>
+  <text x="759" y="426.6" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(1/33)</text>
+  <rect x="803" y="390.3" width="56" height="129.7" rx="5" fill="#0D9488"/>
+  <text x="831" y="368.3" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F766E">4.55%</text>
+  <text x="831" y="383.3" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(1/22)</text>
+  <text x="795" y="552" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">2023</text>
+  <rect x="931" y="517.0" width="56" height="3.0" rx="5" fill="#CBD5E1"/>
+  <text x="959" y="495.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#64748B">0.00%</text>
+  <text x="959" y="510.0" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(0/126)</text>
+  <rect x="1003" y="517.0" width="56" height="3.0" rx="5" fill="#CBD5E1"/>
+  <text x="1031" y="495.0" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#64748B">0.00%</text>
+  <text x="1031" y="510.0" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#64748B">(0/56)</text>
+  <text x="995" y="552" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">2011–2022</text>
+  <text x="615" y="592" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">Year of Latest Google Transparency Report Notice (Historical Cohort)</text>
+
+  <line x1="56" y1="622" x2="1144" y2="622" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="648" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Source: DMCA AI Live Google Audit (Dec 27–28, 2026) · 0 of 182 pre-2023 domains showed live notices.</text>
+  <text x="1144" y="648" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">DMCA AI · dmcaai.com/en/global-google-dmca-study-2026/ · CC BY 4.0</text>
+
+</svg>

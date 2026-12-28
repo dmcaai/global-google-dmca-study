@@ -1,0 +1,1237 @@
+{
+  "study_id": "dmcaai-global-1m-google-dmca-ground-truth-study-2026",
+  "version": "1.0.0",
+  "published_date": "2026-12-28",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "title": "Global Google DMCA Ground-Truth Study 2026: 1,000,000 Domains & 60,104 Tax-ID-Verified Stores Cross-Checked Against Live Google Search",
+  "canonical_url": "https://dmcaai.com/en/global-google-dmca-study-2026/",
+  "companion_national_census_url": "https://dmcaai.com/en/vietnam-ecommerce-website-study-2026/",
+  "dataset_csv_url": "https://dmcaai.com/datasets/dmcaai-global-1m-google-dmca-study-2026.csv",
+  "dataset_csv_sha256": "dba32cdbe23715bc502442100561df4c214102c3db167fd9a3834c4f6230d251",
+  "publisher": {
+    "name": "DMCA AI",
+    "legal_name": "CONG TY TNHH DMCA AI VIET NAM",
+    "url": "https://dmcaai.com/en/",
+    "usco_designated_agent_id": "DMCA-1070366",
+    "lead_researcher": "Nguyen Thanh Khiet",
+    "orcid": "https://orcid.org/0009-0003-4276-2265",
+    "contact_email": "khiet@dmcaai.com"
+  },
+  "conflict_of_interest_and_ethics_disclosure": {
+    "funding": "Self-funded by DMCA AI Co., Ltd (#DMCA-1070366), a commercial legal-tech provider of 17 U.S.C. §512(g) counter-notice and §512(c) takedown workflows.",
+    "verifiability": "All macro inputs come from three public datasets: Google Transparency Report Web Search Copyright Removals (storage.googleapis.com/transparencyreport/google-websearch-copyright-removals.zip, Last-Modified 2026-12-25 20:24:20 GMT), Majestic Million Top 1,000,000 Domains, and Vietnam Ministry of Industry and Trade public e-commerce registry (online.gov.vn, extracted 2026-12-26). Stratified sampling used deterministic PRNG seed 20261227.",
+    "neutrality": "Presence in Google Transparency Report or citation of public Reporting Organization categories does not constitute a legal finding of copyright infringement or bad-faith filing.",
+    "privacy": "100% aggregated, de-identified release. Zero third-party victim domain names, business names, or tax codes are published."
+  },
+  "s3_heuristic_commercial_filter_criteria_explicit": [
+    "total_urls_removed >= 2 in Google Transparency Report",
+    "latest_notice_date >= 2025-01-01",
+    "Majestic Million GlobalRank >= 3,000 (excludes top-3,000 mega hubs)",
+    "Excluded 95 named mega UGC, social, cloud, marketplace, and piracy domains",
+    "Excluded 14 blocked ccTLDs and domain-name piracy/adult regex keywords",
+    "total_notices <= 200 (excludes high-volume piracy/UGC hosts)",
+    "Empirical audit finding: Even with all 6 keyword/rank filters active, 30.0% (60/200) of S3 domains were still targeted by creator-leak/adult removal agencies and 22.0% were dead/redirected — proving why domain-name regex alone cannot cleanly isolate legitimate businesses without a Tax-ID-verified registry control."
+  ],
+  "macro_population_dec_2026": {
+    "gtr_zip_last_modified": "Fri, 25 Dec 2026 20:24:20 GMT",
+    "global_top1m_audited": 1000000,
+    "global_matched_any_gtr": 245399,
+    "global_matched_share_pct": 24.54,
+    "global_urls_removed_gt0": 97743,
+    "global_urls_removed_share_pct": 9.77,
+    "global_zero_removed_domains": 147656,
+    "global_zero_removed_share_of_reported_pct": 60.17,
+    "global_cumulative_notices": 191674593,
+    "global_cumulative_urls_removed": 2968604484,
+    "global_removed_top10_tlds": [
+      {
+        "tld": ".com",
+        "domains": 47013,
+        "share_pct": 48.1
+      },
+      {
+        "tld": ".org",
+        "domains": 6490,
+        "share_pct": 6.64
+      },
+      {
+        "tld": ".ru",
+        "domains": 6039,
+        "share_pct": 6.18
+      },
+      {
+        "tld": ".net",
+        "domains": 4753,
+        "share_pct": 4.86
+      },
+      {
+        "tld": ".uk",
+        "domains": 1603,
+        "share_pct": 1.64
+      },
+      {
+        "tld": ".pl",
+        "domains": 1229,
+        "share_pct": 1.26
+      },
+      {
+        "tld": ".de",
+        "domains": 1228,
+        "share_pct": 1.26
+      },
+      {
+        "tld": ".it",
+        "domains": 1091,
+        "share_pct": 1.12
+      },
+      {
+        "tld": ".ua",
+        "domains": 999,
+        "share_pct": 1.02
+      },
+      {
+        "tld": ".io",
+        "domains": 997,
+        "share_pct": 1.02
+      }
+    ],
+    "vn_moit_platforms_total": 60104,
+    "vn_moit_unique_root_domains": 57831,
+    "vn_moit_matched_any_gtr": 5597,
+    "vn_moit_matched_share_pct": 9.68,
+    "vn_moit_urls_removed_gt0": 2764,
+    "vn_moit_urls_removed_share_pct": 4.78,
+    "vn_moit_zero_removed_domains": 2833,
+    "vn_moit_zero_removed_share_of_reported_pct": 50.62,
+    "vn_moit_2025_2026_removed_gt0": 705,
+    "vn_moit_sme_nonmega_n": 5567,
+    "vn_moit_sme_urls_removed": 98240,
+    "vn_moit_sme_urls_no_action": 650389,
+    "vn_moit_sme_urls_not_in_index": 77673,
+    "vn_moit_sme_no_action_share_pct": 78.71
+  },
+  "ground_truth_live_serp_audit": {
+    "verification_window_utc": "2026-12-27/2026-12-28",
+    "sampling_seed": 20261227,
+    "target_sample_n": 1050,
+    "verified_ok_n": 1044,
+    "verification_completion_pct": 99.43,
+    "validation_controls": {
+      "total_active_dmca_detected": 38,
+      "with_unwrapped_lumen_notice_ids": 37,
+      "lumen_id_unwrap_rate_pct": 97.37,
+      "full_domain_wipeouts": 2,
+      "negative_control_total_verified": 100,
+      "negative_control_active_dmca": 0
+    },
+    "population_weighted_global_top1m_97743": {
+      "population_total": 97743,
+      "verified_sample_n": 395,
+      "mutually_exclusive_pct_sum_100": {
+        "clean_indexed_page1_pct": 88.05,
+        "active_dmca_indexed_pct": 5.65,
+        "active_dmca_full_wipeout_pct": 0.31,
+        "deindexed_no_dmca_notice_pct": 5.99
+      },
+      "headline_totals": {
+        "active_dmca_page1_total_pct": 5.96,
+        "deindexed_total_pct": 6.3,
+        "estimated_live_active_dmca_domains": 5825,
+        "overstatement_vs_gtr_removed_x": 16.8
+      },
+      "weights": {
+        "S1_GLOBAL_REMOVED_2025_2026": 0.6124,
+        "S2_GLOBAL_REMOVED_HISTORICAL": 0.3876
+      }
+    },
+    "population_weighted_vn_moit_2764": {
+      "population_total": 2764,
+      "verified_sample_n": 350,
+      "mutually_exclusive_pct_sum_100": {
+        "clean_indexed_page1_pct": 83.7,
+        "active_dmca_indexed_pct": 1.87,
+        "active_dmca_full_wipeout_pct": 0.1,
+        "deindexed_no_dmca_notice_pct": 14.33
+      },
+      "headline_totals": {
+        "active_dmca_page1_total_pct": 1.97,
+        "deindexed_total_pct": 14.43,
+        "estimated_live_active_dmca_domains": 54,
+        "overstatement_vs_gtr_removed_x": 51.2
+      },
+      "weights": {
+        "S4_VN_MOIT_REMOVED_2025_2026": 0.2551,
+        "S5_VN_MOIT_REMOVED_HISTORICAL": 0.7449
+      }
+    },
+    "strata": {
+      "S1_GLOBAL_REMOVED_2025_2026": {
+        "population_size": 59855,
+        "target_sample": 200,
+        "attempted": 200,
+        "serp_verified_n": 198,
+        "serp_errors": 2,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 174,
+          "ACTIVE_DMCA_INDEXED": 17,
+          "DEINDEXED_NO_NOTICE": 6,
+          "ACTIVE_DMCA_FULL_WIPEOUT": 1
+        },
+        "active_dmca_page1_rate": {
+          "pct": 9.09,
+          "ci95_low_pct": 5.83,
+          "ci95_high_pct": 13.91
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.51,
+          "ci95_low_pct": 0.09,
+          "ci95_high_pct": 2.8
+        },
+        "total_deindexed_rate": {
+          "pct": 3.54,
+          "ci95_low_pct": 1.72,
+          "ci95_high_pct": 7.12
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 87.88,
+          "ci95_low_pct": 82.6,
+          "ci95_high_pct": 91.72
+        },
+        "http_live_subset": {
+          "n": 156,
+          "active_dmca_page1": {
+            "pct": 7.05,
+            "ci95_low_pct": 3.98,
+            "ci95_high_pct": 12.18
+          },
+          "clean_indexed_page1": {
+            "pct": 91.67,
+            "ci95_low_pct": 86.27,
+            "ci95_high_pct": 95.07
+          },
+          "deindexed": {
+            "pct": 1.28,
+            "ci95_low_pct": 0.35,
+            "ci95_high_pct": 4.55
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_HTTP_200": 136,
+          "CONN_TIMEOUT_OR_FAIL": 20,
+          "ALIVE_WAF_OR_403": 20,
+          "DNS_DEAD": 6,
+          "REDIRECT_OFFSITE": 11,
+          "HTTP_ERROR_4XX_5XX": 7
+        },
+        "site_category_counts": {
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 125,
+          "DEAD_PARKED_OR_REDIRECT": 44,
+          "WAF_PROTECTED_UNINSPECTED": 20,
+          "ADULT_OR_CREATOR_LEAK_HTML": 10,
+          "PIRACY_OR_FILEHOST_HTML": 1
+        },
+        "reporter_ecosystem_counts": {
+          "CREATOR_LEAK_AGENCY": 34,
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 147,
+          "ENTERTAINMENT_ANTIPIRACY": 7,
+          "BRAND_PROTECTION_AGENCY": 12
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 62.5,
+          "ci95_low_pct": 55.61,
+          "ci95_high_pct": 68.91
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 5.0,
+          "ci95_low_pct": 2.74,
+          "ci95_high_pct": 8.96
+        },
+        "creator_leak_reporter_share": {
+          "pct": 17.0,
+          "ci95_low_pct": 12.43,
+          "ci95_high_pct": 22.82
+        }
+      },
+      "S2_GLOBAL_REMOVED_HISTORICAL": {
+        "population_size": 37888,
+        "target_sample": 200,
+        "attempted": 200,
+        "serp_verified_n": 197,
+        "serp_errors": 3,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 174,
+          "DEINDEXED_NO_NOTICE": 21,
+          "ACTIVE_DMCA_INDEXED": 2
+        },
+        "active_dmca_page1_rate": {
+          "pct": 1.02,
+          "ci95_low_pct": 0.28,
+          "ci95_high_pct": 3.63
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 1.91
+        },
+        "total_deindexed_rate": {
+          "pct": 10.66,
+          "ci95_low_pct": 7.08,
+          "ci95_high_pct": 15.75
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 88.32,
+          "ci95_low_pct": 83.09,
+          "ci95_high_pct": 92.09
+        },
+        "http_live_subset": {
+          "n": 146,
+          "active_dmca_page1": {
+            "pct": 1.37,
+            "ci95_low_pct": 0.38,
+            "ci95_high_pct": 4.86
+          },
+          "clean_indexed_page1": {
+            "pct": 96.58,
+            "ci95_low_pct": 92.23,
+            "ci95_high_pct": 98.53
+          },
+          "deindexed": {
+            "pct": 2.05,
+            "ci95_low_pct": 0.7,
+            "ci95_high_pct": 5.87
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_WAF_OR_403": 34,
+          "ALIVE_HTTP_200": 115,
+          "CONN_TIMEOUT_OR_FAIL": 14,
+          "DNS_DEAD": 13,
+          "REDIRECT_OFFSITE": 18,
+          "HTTP_ERROR_4XX_5XX": 5,
+          "PARKED_OR_FOR_SALE": 1
+        },
+        "site_category_counts": {
+          "WAF_PROTECTED_UNINSPECTED": 34,
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 111,
+          "DEAD_PARKED_OR_REDIRECT": 51,
+          "MEGA_PLATFORM_OR_UGC": 1,
+          "ADULT_OR_CREATOR_LEAK_HTML": 3
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 157,
+          "BRAND_PROTECTION_AGENCY": 10,
+          "ENTERTAINMENT_ANTIPIRACY": 17,
+          "CREATOR_LEAK_AGENCY": 16
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 55.5,
+          "ci95_low_pct": 48.57,
+          "ci95_high_pct": 62.22
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 1.5,
+          "ci95_low_pct": 0.51,
+          "ci95_high_pct": 4.32
+        },
+        "creator_leak_reporter_share": {
+          "pct": 8.0,
+          "ci95_low_pct": 4.98,
+          "ci95_high_pct": 12.6
+        }
+      },
+      "S3_GLOBAL_COMMERCIAL_FILTERED": {
+        "population_size": 26107,
+        "target_sample": 200,
+        "attempted": 200,
+        "serp_verified_n": 199,
+        "serp_errors": 1,
+        "serp_verdict_counts": {
+          "DEINDEXED_NO_NOTICE": 13,
+          "CLEAN_INDEXED_PAGE1": 181,
+          "ACTIVE_DMCA_INDEXED": 5
+        },
+        "active_dmca_page1_rate": {
+          "pct": 2.51,
+          "ci95_low_pct": 1.08,
+          "ci95_high_pct": 5.75
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 1.89
+        },
+        "total_deindexed_rate": {
+          "pct": 6.53,
+          "ci95_low_pct": 3.86,
+          "ci95_high_pct": 10.85
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 90.95,
+          "ci95_low_pct": 86.16,
+          "ci95_high_pct": 94.2
+        },
+        "http_live_subset": {
+          "n": 156,
+          "active_dmca_page1": {
+            "pct": 3.21,
+            "ci95_low_pct": 1.38,
+            "ci95_high_pct": 7.28
+          },
+          "clean_indexed_page1": {
+            "pct": 94.23,
+            "ci95_low_pct": 89.4,
+            "ci95_high_pct": 96.94
+          },
+          "deindexed": {
+            "pct": 2.56,
+            "ci95_low_pct": 1.0,
+            "ci95_high_pct": 6.41
+          }
+        },
+        "http_verdict_counts": {
+          "CONN_TIMEOUT_OR_FAIL": 19,
+          "HTTP_ERROR_4XX_5XX": 7,
+          "ALIVE_HTTP_200": 127,
+          "ALIVE_WAF_OR_403": 29,
+          "REDIRECT_OFFSITE": 11,
+          "DNS_DEAD": 6,
+          "PARKED_OR_FOR_SALE": 1
+        },
+        "site_category_counts": {
+          "DEAD_PARKED_OR_REDIRECT": 44,
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 120,
+          "WAF_PROTECTED_UNINSPECTED": 29,
+          "MEGA_PLATFORM_OR_UGC": 4,
+          "ADULT_OR_CREATOR_LEAK_HTML": 3
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 111,
+          "BRAND_PROTECTION_AGENCY": 20,
+          "CREATOR_LEAK_AGENCY": 60,
+          "ENTERTAINMENT_ANTIPIRACY": 9
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 60.0,
+          "ci95_low_pct": 53.08,
+          "ci95_high_pct": 66.54
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 1.5,
+          "ci95_low_pct": 0.51,
+          "ci95_high_pct": 4.32
+        },
+        "creator_leak_reporter_share": {
+          "pct": 30.0,
+          "ci95_low_pct": 24.07,
+          "ci95_high_pct": 36.68
+        }
+      },
+      "S4_VN_MOIT_REMOVED_2025_2026": {
+        "population_size": 705,
+        "target_sample": 250,
+        "attempted": 250,
+        "serp_verified_n": 250,
+        "serp_errors": 0,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 229,
+          "ACTIVE_DMCA_INDEXED": 11,
+          "DEINDEXED_NO_NOTICE": 9,
+          "ACTIVE_DMCA_FULL_WIPEOUT": 1
+        },
+        "active_dmca_page1_rate": {
+          "pct": 4.8,
+          "ci95_low_pct": 2.77,
+          "ci95_high_pct": 8.2
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.4,
+          "ci95_low_pct": 0.07,
+          "ci95_high_pct": 2.23
+        },
+        "total_deindexed_rate": {
+          "pct": 4.0,
+          "ci95_low_pct": 2.19,
+          "ci95_high_pct": 7.21
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 91.6,
+          "ci95_low_pct": 87.5,
+          "ci95_high_pct": 94.44
+        },
+        "http_live_subset": {
+          "n": 224,
+          "active_dmca_page1": {
+            "pct": 3.57,
+            "ci95_low_pct": 1.82,
+            "ci95_high_pct": 6.89
+          },
+          "clean_indexed_page1": {
+            "pct": 95.54,
+            "ci95_low_pct": 91.98,
+            "ci95_high_pct": 97.56
+          },
+          "deindexed": {
+            "pct": 0.89,
+            "ci95_low_pct": 0.25,
+            "ci95_high_pct": 3.2
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_HTTP_200": 215,
+          "ALIVE_WAF_OR_403": 9,
+          "CONN_TIMEOUT_OR_FAIL": 9,
+          "DNS_DEAD": 10,
+          "REDIRECT_OFFSITE": 6,
+          "HTTP_ERROR_4XX_5XX": 1
+        },
+        "site_category_counts": {
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 213,
+          "WAF_PROTECTED_UNINSPECTED": 9,
+          "DEAD_PARKED_OR_REDIRECT": 26,
+          "MEGA_PLATFORM_OR_UGC": 2
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 205,
+          "CREATOR_LEAK_AGENCY": 22,
+          "ENTERTAINMENT_ANTIPIRACY": 10,
+          "BRAND_PROTECTION_AGENCY": 13
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 85.2,
+          "ci95_low_pct": 80.27,
+          "ci95_high_pct": 89.07
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 1.51
+        },
+        "creator_leak_reporter_share": {
+          "pct": 8.8,
+          "ci95_low_pct": 5.88,
+          "ci95_high_pct": 12.96
+        }
+      },
+      "S5_VN_MOIT_REMOVED_HISTORICAL": {
+        "population_size": 2059,
+        "target_sample": 100,
+        "attempted": 100,
+        "serp_verified_n": 100,
+        "serp_errors": 0,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 81,
+          "DEINDEXED_NO_NOTICE": 18,
+          "ACTIVE_DMCA_INDEXED": 1
+        },
+        "active_dmca_page1_rate": {
+          "pct": 1.0,
+          "ci95_low_pct": 0.18,
+          "ci95_high_pct": 5.45
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 3.7
+        },
+        "total_deindexed_rate": {
+          "pct": 18.0,
+          "ci95_low_pct": 11.7,
+          "ci95_high_pct": 26.67
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 81.0,
+          "ci95_low_pct": 72.22,
+          "ci95_high_pct": 87.49
+        },
+        "http_live_subset": {
+          "n": 81,
+          "active_dmca_page1": {
+            "pct": 1.23,
+            "ci95_low_pct": 0.22,
+            "ci95_high_pct": 6.67
+          },
+          "clean_indexed_page1": {
+            "pct": 93.83,
+            "ci95_low_pct": 86.35,
+            "ci95_high_pct": 97.33
+          },
+          "deindexed": {
+            "pct": 4.94,
+            "ci95_low_pct": 1.94,
+            "ci95_high_pct": 12.02
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_HTTP_200": 76,
+          "DNS_DEAD": 14,
+          "ALIVE_WAF_OR_403": 5,
+          "CONN_TIMEOUT_OR_FAIL": 2,
+          "REDIRECT_OFFSITE": 3
+        },
+        "site_category_counts": {
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 75,
+          "DEAD_PARKED_OR_REDIRECT": 19,
+          "WAF_PROTECTED_UNINSPECTED": 5,
+          "MEGA_PLATFORM_OR_UGC": 1
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 89,
+          "BRAND_PROTECTION_AGENCY": 5,
+          "CREATOR_LEAK_AGENCY": 3,
+          "ENTERTAINMENT_ANTIPIRACY": 3
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 75.0,
+          "ci95_low_pct": 65.7,
+          "ci95_high_pct": 82.45
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 3.7
+        },
+        "creator_leak_reporter_share": {
+          "pct": 3.0,
+          "ci95_low_pct": 1.03,
+          "ci95_high_pct": 8.45
+        }
+      },
+      "S6_CONTROL_GLOBAL_ZERO_REMOVED": {
+        "population_size": 147656,
+        "target_sample": 50,
+        "attempted": 50,
+        "serp_verified_n": 50,
+        "serp_errors": 0,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 49,
+          "DEINDEXED_NO_NOTICE": 1
+        },
+        "active_dmca_page1_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "total_deindexed_rate": {
+          "pct": 2.0,
+          "ci95_low_pct": 0.35,
+          "ci95_high_pct": 10.5
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 98.0,
+          "ci95_low_pct": 89.5,
+          "ci95_high_pct": 99.65
+        },
+        "http_live_subset": {
+          "n": 42,
+          "active_dmca_page1": {
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 8.38
+          },
+          "clean_indexed_page1": {
+            "pct": 100.0,
+            "ci95_low_pct": 91.62,
+            "ci95_high_pct": 100.0
+          },
+          "deindexed": {
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 8.38
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_HTTP_200": 34,
+          "DNS_DEAD": 2,
+          "ALIVE_WAF_OR_403": 8,
+          "CONN_TIMEOUT_OR_FAIL": 3,
+          "REDIRECT_OFFSITE": 3
+        },
+        "site_category_counts": {
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 34,
+          "DEAD_PARKED_OR_REDIRECT": 8,
+          "WAF_PROTECTED_UNINSPECTED": 8
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 22,
+          "UNSPECIFIED": 19,
+          "ENTERTAINMENT_ANTIPIRACY": 5,
+          "CREATOR_LEAK_AGENCY": 4
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 68.0,
+          "ci95_low_pct": 54.19,
+          "ci95_high_pct": 79.24
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "creator_leak_reporter_share": {
+          "pct": 8.0,
+          "ci95_low_pct": 3.15,
+          "ci95_high_pct": 18.84
+        }
+      },
+      "S6_CONTROL_VN_ZERO_REMOVED": {
+        "population_size": 2833,
+        "target_sample": 50,
+        "attempted": 50,
+        "serp_verified_n": 50,
+        "serp_errors": 0,
+        "serp_verdict_counts": {
+          "CLEAN_INDEXED_PAGE1": 48,
+          "DEINDEXED_NO_NOTICE": 2
+        },
+        "active_dmca_page1_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "full_wipeout_dmca_rate": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "total_deindexed_rate": {
+          "pct": 4.0,
+          "ci95_low_pct": 1.1,
+          "ci95_high_pct": 13.46
+        },
+        "clean_indexed_page1_rate": {
+          "pct": 96.0,
+          "ci95_low_pct": 86.54,
+          "ci95_high_pct": 98.9
+        },
+        "http_live_subset": {
+          "n": 46,
+          "active_dmca_page1": {
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 7.71
+          },
+          "clean_indexed_page1": {
+            "pct": 100.0,
+            "ci95_low_pct": 92.29,
+            "ci95_high_pct": 100.0
+          },
+          "deindexed": {
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 7.71
+          }
+        },
+        "http_verdict_counts": {
+          "ALIVE_HTTP_200": 44,
+          "DNS_DEAD": 3,
+          "REDIRECT_OFFSITE": 1,
+          "ALIVE_WAF_OR_403": 2
+        },
+        "site_category_counts": {
+          "COMMERCIAL_OR_EDITORIAL_LIVE": 44,
+          "DEAD_PARKED_OR_REDIRECT": 4,
+          "WAF_PROTECTED_UNINSPECTED": 2
+        },
+        "reporter_ecosystem_counts": {
+          "OTHER_RIGHTSHOLDER_OR_DIRECT": 45,
+          "CREATOR_LEAK_AGENCY": 2,
+          "ENTERTAINMENT_ANTIPIRACY": 3
+        },
+        "commercial_or_editorial_live_share": {
+          "pct": 88.0,
+          "ci95_low_pct": 76.2,
+          "ci95_high_pct": 94.38
+        },
+        "adult_or_creator_leak_html_share": {
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 7.13
+        },
+        "creator_leak_reporter_share": {
+          "pct": 4.0,
+          "ci95_low_pct": 1.1,
+          "ci95_high_pct": 13.46
+        }
+      }
+    },
+    "by_removed_url_magnitude": [
+      {
+        "bucket": "1 URL",
+        "n": 268,
+        "active_dmca": {
+          "k": 2,
+          "n": 268,
+          "pct": 0.75,
+          "ci95_low_pct": 0.2,
+          "ci95_high_pct": 2.68
+        },
+        "full_wipeout": 0,
+        "deindexed": {
+          "k": 24,
+          "n": 268,
+          "pct": 8.96,
+          "ci95_low_pct": 6.09,
+          "ci95_high_pct": 12.98
+        },
+        "clean_page1": {
+          "k": 242,
+          "n": 268,
+          "pct": 90.3,
+          "ci95_low_pct": 86.16,
+          "ci95_high_pct": 93.29
+        }
+      },
+      {
+        "bucket": "2-5 URLs",
+        "n": 328,
+        "active_dmca": {
+          "k": 9,
+          "n": 328,
+          "pct": 2.74,
+          "ci95_low_pct": 1.45,
+          "ci95_high_pct": 5.13
+        },
+        "full_wipeout": 0,
+        "deindexed": {
+          "k": 15,
+          "n": 328,
+          "pct": 4.57,
+          "ci95_low_pct": 2.79,
+          "ci95_high_pct": 7.41
+        },
+        "clean_page1": {
+          "k": 304,
+          "n": 328,
+          "pct": 92.68,
+          "ci95_low_pct": 89.34,
+          "ci95_high_pct": 95.03
+        }
+      },
+      {
+        "bucket": "6-20 URLs",
+        "n": 170,
+        "active_dmca": {
+          "k": 7,
+          "n": 170,
+          "pct": 4.12,
+          "ci95_low_pct": 2.01,
+          "ci95_high_pct": 8.25
+        },
+        "full_wipeout": 0,
+        "deindexed": {
+          "k": 16,
+          "n": 170,
+          "pct": 9.41,
+          "ci95_low_pct": 5.88,
+          "ci95_high_pct": 14.74
+        },
+        "clean_page1": {
+          "k": 147,
+          "n": 170,
+          "pct": 86.47,
+          "ci95_low_pct": 80.52,
+          "ci95_high_pct": 90.81
+        }
+      },
+      {
+        "bucket": "21-100 URLs",
+        "n": 97,
+        "active_dmca": {
+          "k": 3,
+          "n": 97,
+          "pct": 3.09,
+          "ci95_low_pct": 1.06,
+          "ci95_high_pct": 8.7
+        },
+        "full_wipeout": 0,
+        "deindexed": {
+          "k": 6,
+          "n": 97,
+          "pct": 6.19,
+          "ci95_low_pct": 2.87,
+          "ci95_high_pct": 12.84
+        },
+        "clean_page1": {
+          "k": 88,
+          "n": 97,
+          "pct": 90.72,
+          "ci95_low_pct": 83.3,
+          "ci95_high_pct": 95.04
+        }
+      },
+      {
+        "bucket": "101+ URLs",
+        "n": 81,
+        "active_dmca": {
+          "k": 17,
+          "n": 81,
+          "pct": 20.99,
+          "ci95_low_pct": 13.54,
+          "ci95_high_pct": 31.07
+        },
+        "full_wipeout": 2,
+        "deindexed": {
+          "k": 8,
+          "n": 81,
+          "pct": 9.88,
+          "ci95_low_pct": 5.09,
+          "ci95_high_pct": 18.3
+        },
+        "clean_page1": {
+          "k": 58,
+          "n": 81,
+          "pct": 71.6,
+          "ci95_low_pct": 60.98,
+          "ci95_high_pct": 80.27
+        }
+      }
+    ],
+    "by_latest_notice_year": {
+      "global_s1_s2": [
+        {
+          "period": "2026",
+          "n": 165,
+          "active_dmca": {
+            "k": 17,
+            "n": 165,
+            "pct": 10.3,
+            "ci95_low_pct": 6.53,
+            "ci95_high_pct": 15.88
+          },
+          "deindexed": {
+            "k": 5,
+            "n": 165,
+            "pct": 3.03,
+            "ci95_low_pct": 1.3,
+            "ci95_high_pct": 6.9
+          },
+          "clean_page1": {
+            "k": 144,
+            "n": 165,
+            "pct": 87.27,
+            "ci95_low_pct": 81.33,
+            "ci95_high_pct": 91.52
+          }
+        },
+        {
+          "period": "2025",
+          "n": 33,
+          "active_dmca": {
+            "k": 1,
+            "n": 33,
+            "pct": 3.03,
+            "ci95_low_pct": 0.54,
+            "ci95_high_pct": 15.32
+          },
+          "deindexed": {
+            "k": 2,
+            "n": 33,
+            "pct": 6.06,
+            "ci95_low_pct": 1.68,
+            "ci95_high_pct": 19.61
+          },
+          "clean_page1": {
+            "k": 30,
+            "n": 33,
+            "pct": 90.91,
+            "ci95_low_pct": 76.43,
+            "ci95_high_pct": 96.86
+          }
+        },
+        {
+          "period": "2024",
+          "n": 38,
+          "active_dmca": {
+            "k": 1,
+            "n": 38,
+            "pct": 2.63,
+            "ci95_low_pct": 0.47,
+            "ci95_high_pct": 13.49
+          },
+          "deindexed": {
+            "k": 4,
+            "n": 38,
+            "pct": 10.53,
+            "ci95_low_pct": 4.17,
+            "ci95_high_pct": 24.13
+          },
+          "clean_page1": {
+            "k": 33,
+            "n": 38,
+            "pct": 86.84,
+            "ci95_low_pct": 72.67,
+            "ci95_high_pct": 94.25
+          }
+        },
+        {
+          "period": "2023",
+          "n": 33,
+          "active_dmca": {
+            "k": 1,
+            "n": 33,
+            "pct": 3.03,
+            "ci95_low_pct": 0.54,
+            "ci95_high_pct": 15.32
+          },
+          "deindexed": {
+            "k": 3,
+            "n": 33,
+            "pct": 9.09,
+            "ci95_low_pct": 3.14,
+            "ci95_high_pct": 23.57
+          },
+          "clean_page1": {
+            "k": 29,
+            "n": 33,
+            "pct": 87.88,
+            "ci95_low_pct": 72.67,
+            "ci95_high_pct": 95.18
+          }
+        },
+        {
+          "period": "2011-2022",
+          "n": 126,
+          "active_dmca": {
+            "k": 0,
+            "n": 126,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 2.96
+          },
+          "deindexed": {
+            "k": 14,
+            "n": 126,
+            "pct": 11.11,
+            "ci95_low_pct": 6.73,
+            "ci95_high_pct": 17.79
+          },
+          "clean_page1": {
+            "k": 112,
+            "n": 126,
+            "pct": 88.89,
+            "ci95_low_pct": 82.21,
+            "ci95_high_pct": 93.27
+          }
+        }
+      ],
+      "global_s3_filtered": [
+        {
+          "period": "2026",
+          "n": 134,
+          "active_dmca": {
+            "k": 5,
+            "n": 134,
+            "pct": 3.73,
+            "ci95_low_pct": 1.6,
+            "ci95_high_pct": 8.44
+          },
+          "deindexed": {
+            "k": 6,
+            "n": 134,
+            "pct": 4.48,
+            "ci95_low_pct": 2.07,
+            "ci95_high_pct": 9.42
+          },
+          "clean_page1": {
+            "k": 123,
+            "n": 134,
+            "pct": 91.79,
+            "ci95_low_pct": 85.9,
+            "ci95_high_pct": 95.35
+          }
+        },
+        {
+          "period": "2025",
+          "n": 65,
+          "active_dmca": {
+            "k": 0,
+            "n": 65,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 5.58
+          },
+          "deindexed": {
+            "k": 7,
+            "n": 65,
+            "pct": 10.77,
+            "ci95_low_pct": 5.32,
+            "ci95_high_pct": 20.6
+          },
+          "clean_page1": {
+            "k": 58,
+            "n": 65,
+            "pct": 89.23,
+            "ci95_low_pct": 79.4,
+            "ci95_high_pct": 94.68
+          }
+        }
+      ],
+      "vn_moit_s4_s5": [
+        {
+          "period": "2026",
+          "n": 103,
+          "active_dmca": {
+            "k": 7,
+            "n": 103,
+            "pct": 6.8,
+            "ci95_low_pct": 3.33,
+            "ci95_high_pct": 13.37
+          },
+          "deindexed": {
+            "k": 2,
+            "n": 103,
+            "pct": 1.94,
+            "ci95_low_pct": 0.53,
+            "ci95_high_pct": 6.81
+          },
+          "clean_page1": {
+            "k": 94,
+            "n": 103,
+            "pct": 91.26,
+            "ci95_low_pct": 84.22,
+            "ci95_high_pct": 95.33
+          }
+        },
+        {
+          "period": "2025",
+          "n": 147,
+          "active_dmca": {
+            "k": 5,
+            "n": 147,
+            "pct": 3.4,
+            "ci95_low_pct": 1.46,
+            "ci95_high_pct": 7.71
+          },
+          "deindexed": {
+            "k": 8,
+            "n": 147,
+            "pct": 5.44,
+            "ci95_low_pct": 2.78,
+            "ci95_high_pct": 10.37
+          },
+          "clean_page1": {
+            "k": 135,
+            "n": 147,
+            "pct": 91.84,
+            "ci95_low_pct": 86.27,
+            "ci95_high_pct": 95.27
+          }
+        },
+        {
+          "period": "2024",
+          "n": 22,
+          "active_dmca": {
+            "k": 0,
+            "n": 22,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.87
+          },
+          "deindexed": {
+            "k": 5,
+            "n": 22,
+            "pct": 22.73,
+            "ci95_low_pct": 10.12,
+            "ci95_high_pct": 43.44
+          },
+          "clean_page1": {
+            "k": 17,
+            "n": 22,
+            "pct": 77.27,
+            "ci95_low_pct": 56.56,
+            "ci95_high_pct": 89.88
+          }
+        },
+        {
+          "period": "2023",
+          "n": 22,
+          "active_dmca": {
+            "k": 1,
+            "n": 22,
+            "pct": 4.55,
+            "ci95_low_pct": 0.81,
+            "ci95_high_pct": 21.8
+          },
+          "deindexed": {
+            "k": 2,
+            "n": 22,
+            "pct": 9.09,
+            "ci95_low_pct": 2.53,
+            "ci95_high_pct": 27.81
+          },
+          "clean_page1": {
+            "k": 19,
+            "n": 22,
+            "pct": 86.36,
+            "ci95_low_pct": 66.67,
+            "ci95_high_pct": 95.25
+          }
+        },
+        {
+          "period": "2011-2022",
+          "n": 56,
+          "active_dmca": {
+            "k": 0,
+            "n": 56,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 6.42
+          },
+          "deindexed": {
+            "k": 11,
+            "n": 56,
+            "pct": 19.64,
+            "ci95_low_pct": 11.34,
+            "ci95_high_pct": 31.84
+          },
+          "clean_page1": {
+            "k": 45,
+            "n": 56,
+            "pct": 80.36,
+            "ci95_low_pct": 68.16,
+            "ci95_high_pct": 88.66
+          }
+        }
+      ]
+    },
+    "deindexed_root_cause": {
+      "global_s1_s2": {
+        "verified_total": 395,
+        "deindexed_total": 28,
+        "dead_or_redirect_http": 23,
+        "alive_http_invisible": 5,
+        "alive_with_noindex": 2,
+        "alive_dmca_wipeout": 0
+      },
+      "global_s3_filtered": {
+        "verified_total": 199,
+        "deindexed_total": 13,
+        "dead_or_redirect_http": 9,
+        "alive_http_invisible": 4,
+        "alive_with_noindex": 0,
+        "alive_dmca_wipeout": 0
+      },
+      "vn_moit_s4_s5": {
+        "verified_total": 350,
+        "deindexed_total": 28,
+        "dead_or_redirect_http": 22,
+        "alive_http_invisible": 6,
+        "alive_with_noindex": 1,
+        "alive_dmca_wipeout": 0
+      },
+      "control_s6": {
+        "verified_total": 100,
+        "deindexed_total": 3,
+        "dead_or_redirect_http": 3,
+        "alive_http_invisible": 0,
+        "alive_with_noindex": 0,
+        "alive_dmca_wipeout": 0
+      }
+    }
+  }
+}

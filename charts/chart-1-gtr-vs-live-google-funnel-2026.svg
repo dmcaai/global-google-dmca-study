@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="4-Stage Google DMCA Reality Funnel comparing 1,000,000 Global Domains and 57,831 Tax-ID-Verified Stores">
+
+  <rect width="1200" height="675" fill="#FFFFFF" rx="0"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="0" y="0" width="220" height="6" fill="#0284C7"/>
+  <text x="56" y="54" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#0F172A" letter-spacing="-0.4">Google Transparency Report vs. Live Google Search: The 17x–51x Reality Gap</text>
+  <text x="56" y="82" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#475569">Share of domains surviving each verification filter (1,000,000 Global Top Domains vs. 57,831 Tax-ID-Verified VN Stores · Dec 2026)</text>
+  <line x1="56" y1="100" x2="1144" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left Panel: Global Top 1,000,000 -->
+  <rect x="56" y="122" width="528" height="476" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="84" y="158" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">GLOBAL TOP 1,000,000 DOMAINS</text>
+  <text x="84" y="180" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748B">Majestic Million × Google Transparency Report (Dec 25, 2026)</text>
+
+  <!-- G Stage 1 -->
+  <text x="84" y="220" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">1. Named in Any DMCA Report (GTR)</text>
+  <text x="556" y="220" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">245,399 (24.54%)</text>
+  <rect x="84" y="230" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="84" y="230" width="472" height="32" rx="6" fill="#64748B"/>
+  <text x="96" y="251" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">60.17% (147,656 domains) had ZERO URLs removed by Google</text>
+
+  <!-- G Stage 2 -->
+  <text x="84" y="298" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">2. Historical urls_removed &gt; 0 (2011–2026)</text>
+  <text x="556" y="298" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">97,743 (9.77%)</text>
+  <rect x="84" y="308" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="84" y="308" width="188" height="32" rx="6" fill="#0284C7"/>
+  <text x="282" y="329" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Cumulative archive (not live SERP state)</text>
+
+  <!-- G Stage 3 -->
+  <text x="84" y="376" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">3. Still Showing Live Page-1 DMCA Notice Today</text>
+  <text x="556" y="376" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#B91C1C">~5,825 (0.58%)</text>
+  <rect x="84" y="386" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="84" y="386" width="14" height="32" rx="4" fill="#DC2626"/>
+  <text x="108" y="407" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">5.96% weighted of GTR-removed (88.05% CLEAN on page 1)</text>
+
+  <!-- G Callout Box -->
+  <rect x="84" y="446" width="472" height="126" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+  <text x="102" y="476" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#991B1B">Overstatement If Citing Raw GTR as "Currently Delisted"</text>
+  <text x="102" y="514" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="800" fill="#B91C1C">16.8x</text>
+  <text x="200" y="502" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#7F1D1D">vs. historical urls_removed &gt; 0 (97,743 vs ~5,825)</text>
+  <text x="200" y="522" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#7F1D1D">42.1x vs. raw DMCA reports (245,399 vs ~5,825)</text>
+  <text x="102" y="553" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#991B1B">Negative control (n = 50, 0 removed): 0.00% live DMCA · 100% live indexed</text>
+
+  <!-- Right Panel: Vietnam MOIT Tax-ID-Verified -->
+  <rect x="616" y="122" width="528" height="476" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="644" y="158" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#0F172A">VIETNAM TAX-ID-VERIFIED CENSUS</text>
+  <text x="644" y="180" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748B">60,104 MOIT Platforms (57,831 Root Domains · online.gov.vn)</text>
+
+  <!-- VN Stage 1 -->
+  <text x="644" y="220" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">1. Named in Any DMCA Report (GTR)</text>
+  <text x="1116" y="220" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">5,597 (9.68%)</text>
+  <rect x="644" y="230" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="644" y="230" width="472" height="32" rx="6" fill="#64748B"/>
+  <text x="656" y="251" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">50.62% (2,833 stores) had ZERO URLs removed by Google</text>
+
+  <!-- VN Stage 2 -->
+  <text x="644" y="298" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">2. Historical urls_removed &gt; 0 (2011–2026)</text>
+  <text x="1116" y="298" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800" fill="#0369A1">2,764 (4.78%)</text>
+  <rect x="644" y="308" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="644" y="308" width="233" height="32" rx="6" fill="#0284C7"/>
+  <text x="888" y="329" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">78.7% of SME URLs = No Action</text>
+
+  <!-- VN Stage 3 -->
+  <text x="644" y="376" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">3. Still Showing Live Page-1 DMCA Notice Today</text>
+  <text x="1116" y="376" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800" fill="#047857">~54 sites (0.09%)</text>
+  <rect x="644" y="386" width="472" height="32" rx="6" fill="#E2E8F0"/>
+  <rect x="644" y="386" width="10" height="32" rx="4" fill="#059669"/>
+  <text x="664" y="407" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#047857">1.97% weighted (n = 350/350) · Matches 100% Census (57–59)!</text>
+
+  <!-- VN Callout Box -->
+  <rect x="644" y="446" width="472" height="126" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="662" y="476" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#065F46">Independent Replication of Full National Census</text>
+  <text x="662" y="514" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="800" fill="#047857">50.8x</text>
+  <text x="760" y="502" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#064E3B">smaller than GTR 2,764 (102.7x vs 5,597 reports)</text>
+  <text x="760" y="522" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#064E3B">Sample (~54) matches 100% SERP census (57–59)</text>
+  <text x="662" y="553" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#065F46">Negative control (n = 50, 0 removed): 0.00% live DMCA · 100% live indexed</text>
+
+  <line x1="56" y1="622" x2="1144" y2="622" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="648" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Source: DMCA AI Audit (N = 1,044/1,050 live, Dec 27–28, 2026) · GTR (Dec 25, 2026) · Majestic · MOIT</text>
+  <text x="1144" y="648" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0284C7">DMCA AI · dmcaai.com/en/global-google-dmca-study-2026/ · CC BY 4.0</text>
+
+</svg>
