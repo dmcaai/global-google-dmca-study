@@ -32,6 +32,11 @@
       "resource_type": "publication-report"
     },
     {
+      "identifier": "10.5281/zenodo.25295862",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
       "identifier": "https://github.com/dmcaai/vietnam-ecommerce-dmca-study",
       "relation": "references",
       "resource_type": "dataset"
