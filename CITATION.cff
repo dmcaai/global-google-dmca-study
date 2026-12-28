@@ -9,6 +9,14 @@ authors:
     affiliation: "DMCA AI Co., Ltd. (USCO Designated Agent #DMCA-1070366)"
     orcid: "https://orcid.org/0009-0003-4276-2265"
 version: "2026.12"
+doi: "10.5281/zenodo.25703063"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25703063"
+    description: "Zenodo Concept DOI representing all versions"
+  - type: doi
+    value: "10.5281/zenodo.25703064"
+    description: "Zenodo Version DOI for release v2026.12"
 date-released: 2026-12-28
 license: CC-BY-4.0
 url: "https://dmcaai.com/en/global-google-dmca-study/"

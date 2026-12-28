@@ -1,5 +1,6 @@
 # Global Google DMCA Ground-Truth Study (1,000,000 Top Domains Live SERP Audit)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703063.svg)](https://doi.org/10.5281/zenodo.25703063)
 [![Data & Charts License: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Charts-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--4276--2265-A6CE39.svg)](https://orcid.org/0009-0003-4276-2265)
@@ -7,9 +8,10 @@
 
 Open, de-identified empirical dataset and replication code published by **DMCA AI Co., Ltd.** (U.S. Copyright Office Designated Agent `#DMCA-1070366`), auditing the **Majestic Million (Top 1,000,000 global domains)** against Google's complete **Web Search Copyright Removals Transparency Report** archive (snapshot `2026-12-25 20:24:20 GMT`) and double-checking historical archive counts directly against **live Google Search results** (`seed = 20261227`, **`1,044 / 1,050 = 99.43%`** verified live).
 
+- **Permanent Zenodo Concept DOI (All Versions):** https://doi.org/10.5281/zenodo.25703063 (Version `v2026.12` DOI: https://doi.org/10.5281/zenodo.25703064)
 - **Full Interactive Report & Copy-Ready Press Quotes:** https://dmcaai.com/en/global-google-dmca-study/
 - **Official Press Kit & High-Res Assets:** https://dmcaai.com/en/press-kit/
-- **Companion National Tax-ID Control Repository:** https://github.com/dmcaai/vietnam-ecommerce-dmca-study
+- **Companion National Tax-ID Control Repository:** https://github.com/dmcaai/vietnam-ecommerce-dmca-study (`DOI: 10.5281/zenodo.25295862`)
 - **Live 3-Layer Google Index & Lumen DMCA Diagnostic Tool:** https://dmcaai.com/en/check-dmca/
 
 ---
@@ -105,18 +107,19 @@ python3 scripts/verify_checksums.py
 ## How to Cite
 
 ### APA 7th Edition
-> Nguyen, T. K., & DMCA AI Research Group. (2026). *Global Google DMCA ground-truth study 2026: 1,000,000 top domains cross-checked against live Google Search* (Version 2026.12) [Data set]. DMCA AI Co., Ltd. (#DMCA-1070366). https://dmcaai.com/en/global-google-dmca-study/
+> Nguyen, T. K., & DMCA AI Research Group. (2026). *Global Google DMCA ground-truth study: 1,000,000 top domains cross-checked against live Google Search* (Version 2026.12) [Data set]. Zenodo / DMCA AI Co., Ltd. (#DMCA-1070366). https://doi.org/10.5281/zenodo.25703063
 
 ### BibTeX
 ```bibtex
 @dataset{nguyen2026globaldmca1m,
   author    = {Nguyen, Thanh Khiet and {DMCA AI Research Group}},
-  title     = {Global Google DMCA Ground-Truth Study 2026: 1,000,000 Top Domains Cross-Checked Against Live Google Search},
+  title     = {Global Google DMCA Ground-Truth Study: 1,000,000 Top Domains Cross-Checked Against Live Google Search},
   year      = {2026},
   month     = {dec},
   version   = {2026.12},
-  publisher = {DMCA AI Co., Ltd. (USCO Designated Agent \#DMCA-1070366)},
+  publisher = {Zenodo / DMCA AI Co., Ltd. (USCO Designated Agent \#DMCA-1070366)},
+  doi       = {10.5281/zenodo.25703063},
   url       = {https://dmcaai.com/en/global-google-dmca-study/},
-  note      = {CC BY 4.0; N=1,044/1,050 live verified (seed=20261227); CSV SHA-256: dba32cdbe23715bc502442100561df4c214102c3db167fd9a3834c4f6230d251}
+  note      = {CC BY 4.0; Version v2026.12 DOI: 10.5281/zenodo.25703064; N=1,044/1,050 live verified (seed=20261227); CSV SHA-256: dba32cdbe23715bc502442100561df4c214102c3db167fd9a3834c4f6230d251}
 }
 ```
